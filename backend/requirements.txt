@@ -1,0 +1,8 @@
+google-generativeai
+google-api-core
+google-adk
+python-dotenv
+pandas
+pdfplumber
+python-docx
+openpyxl
